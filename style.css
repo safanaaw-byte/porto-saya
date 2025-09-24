@@ -1,0 +1,79 @@
+/* Hero Section with Soft Pink + Hot Pink Animated Stripes */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: repeating-linear-gradient(
+    -45deg,
+    #fad5e3 0px,
+    #ffe6f0 40px,
+    #f95f8f 40px,
+    #b92352 80px
+  );
+  background-size: 200% 200%;
+  animation: moveStripes 10s linear infinite;
+  z-index: -1;
+}
+
+@keyframes moveStripes {
+  from { background-position: 0 0; }
+  to { background-position: 0 -400px; }
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-shadow: 4px 4px 12px rgba(207, 34, 97, 0.6);
+}
+
+/* Animasi teks */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-text h4,
+.about-text p {
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.about-text h4 {
+  animation-delay: 0.2s;
+}
+.about-text p:nth-of-type(1) {
+  animation-delay: 0.4s;
+}
+.about-text p:nth-of-type(2) {
+  animation-delay: 0.6s;
+}
+.about-text p:nth-of-type(3) {
+  animation-delay: 0.8s;
+}
+
+/* Shadow foto */
+.about-img img {
+  box-shadow: 0 8px 20px rgba(173, 11, 90, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.about-img img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+}
+

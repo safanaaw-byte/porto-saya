@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portofolio</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      .navbar-magenta {
+        background-color: #f95f8f !important;
+      }
+      .navbar-magenta .nav-link,
+      .navbar-magenta .navbar-brand {
+        color: white !important;
+      }
+      .navbar-magenta .nav-link:hover {
+        color: #fdb6cd !important;
+      }
+      .hover-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .hover-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0px 15px 30px rgba(0,0,0,0.15);
+      }
+
+      /* Progress Bar Styling */
+      .progress {
+        height: 20px;
+        background: #f8d7e0;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .progress-bar {
+        width: 0;
+        height: 100%;
+        transition: width 2s ease-in-out;
+        border-radius: 10px;
+        background: linear-gradient(90deg, #f95f8f, #ff99c2);
+      }
+    </style>
+  </head>
+  <body>
+    
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-magenta fixed-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <span class="me-2">Portofolio</span>
+      <img src="gambar/Ook voor saar - Edited.png" alt="Logo" style="height:50px; width:auto;" class="ms-2">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+      aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills-tools">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#project">Project</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- End Navbar -->
+
+<!-- Hero -->
+<div class="container-fluid hero text-center text-white">
+  <div style="text-shadow: 4px 4px 12px rgba(207, 34, 97, 0.751);">
+    <h4 class="display-3 fw-bold">
+      Welcome to My <span style="color: #f95f8f;">Portofolio</span>
+    </h4>
+    <p class="lead fs-3">Showcasing Skills, Projects & Creativity</p>
+  </div>
+</div>
+<!-- End Hero -->
+
+<!-- About Me --> 
+<section id="about" class="d-flex align-items-center py-5" style="background-color: #ffe4ec; min-height: 100vh;">
+  <div class="container">
+    <h2 class="text-center mb-5" style="font-size: 2.5rem; font-weight: bold;">
+      About <span style="color:#f95f8f;">Me</span>
+    </h2>
+    <div class="row align-items-center">
+      <div class="col-md-7 about-text">
+        <h4 style="font-size: 1.5rem; font-weight: 600; color:#333;">
+          Safana Azahramadhani Wibowo
+        </h4>
+        <p style="font-size: 1.1rem; line-height: 1.8; color:#444;">
+          I am a passionate <strong>Software Engineering student</strong> with a strong foundation 
+          in <strong>design, IT, and programming</strong>. My background combines technical knowledge 
+          with creativity, allowing me to develop <em>practical yet innovative solutions</em>.
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; color:#444;">
+          Beyond coding, I have a deep interest in <strong>storytelling</strong> and enjoy writing across 
+          diverse genres. This creativity enhances my ability to think outside the box, design 
+          engaging user experiences, and communicate ideas clearly. 
+        </p>
+        <p style="font-size: 1.1rem; line-height: 1.8; color:#444;">
+          I am highly motivated to grow in the <strong>tech and digital business industry</strong>, 
+          focusing on building user-friendly applications, modern websites, and solutions that combine 
+          functionality with aesthetics. My goal is to contribute to innovative projects that bring 
+          value to both people and businesses.
+        </p>
+      </div>
+      <div class="col-md-5 text-center about-img">
+        <img src="gambar/aku.png" class="img-fluid rounded-circle border border-3 border-white"
+             alt="Profile" style="max-width: 75%; height: auto;">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" class="d-flex align-items-center justify-content-center" 
+         style="min-height:100vh; background: linear-gradient(135deg, #ffe6f0, #fddde6);">
+  <div class="container text-center">
+    <h2 class="mb-4 display-5 fw-bold" data-aos="fade-up">My <span style="color:#f95f8f;">Education</span></h2>
+    <p class="mb-5 fs-5" data-aos="fade-up" data-aos-delay="200">History Of My Education</p>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card shadow-lg border-0 h-100 rounded-4 p-4 hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-school fa-4x mb-4" style="color:#f95f8f;"></i>
+            <h4 class="card-title fw-bold">Kindergarten</h4>
+            <p class="card-text fs-5">Tunas Ceria</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card shadow-lg border-0 h-100 rounded-4 p-4 hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-school fa-4x mb-4" style="color:#f95f8f;"></i>
+            <h4 class="card-title fw-bold">Elementary</h4>
+            <p class="card-text fs-5">Generasi Rabbani</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card shadow-lg border-0 h-100 rounded-4 p-4 hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-landmark fa-4x mb-4" style="color:#f95f8f;"></i>
+            <h4 class="card-title fw-bold">Middle School</h4>
+            <p class="card-text fs-5">Al - Fajar</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3" data-aos="zoom-in" data-aos-delay="400">
+        <div class="card shadow-lg border-0 h-100 rounded-4 p-4 hover-card">
+          <div class="card-body">
+            <i class="fa-solid fa-graduation-cap fa-4x mb-4" style="color:#f95f8f;"></i>
+            <h4 class="card-title fw-bold">High School</h4>
+            <p class="card-text fs-5">SMKN 2 Bekasi</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills & Tools -->
+<section id="skills-tools" class="py-5" style="background: #fff0f5; min-height:100vh; display:flex; align-items:center;">
+  <div class="container">
+    <h2 class="text-center mb-4 display-5 fw-bold" data-aos="fade-up">My <span style="color:#f95f8f;">Skills</span></h2>
+    <p class="text-center fs-5 mb-5" data-aos="fade-up" data-aos-delay="200">Skill yang dapat saya kuasai</p>
+
+    <div class="row justify-content-center">
+      <!-- Skills Cards only -->
+      <div class="col-md-8 mb-4">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="card shadow-lg border-0 text-center p-4 h-100 hover-card">
+              <i class="fa-solid fa-code fa-3x mb-3" style="color:#f95f8f;"></i>
+              <h5 class="fw-bold">Coding</h5>
+              <p class="mb-0 text-muted">i can create websites using php,html</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card shadow-lg border-0 text-center p-4 h-100 hover-card">
+              <i class="fa-solid fa-pencil-ruler fa-3x mb-3" style="color:#f95f8f;"></i>
+              <h5 class="fw-bold">Design</h5>
+              <p class="mb-0 text-muted">i can make ui/ux,poster design,cover,logo</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card shadow-lg border-0 text-center p-4 h-100 hover-card">
+              <i class="fa-solid fa-chart-line fa-3x mb-3" style="color:#f95f8f;"></i>
+              <h5 class="fw-bold">Data Analyst</h5>
+              <p class="mb-0 text-muted">i have analyst social media's trendsetter</p>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="card shadow-lg border-0 text-center p-4 h-100 hover-card">
+              <i class="fa-solid fa-headset fa-3x mb-3" style="color:#f95f8f;"></i>
+              <h5 class="fw-bold">Drawing</h5>
+              <p class="mb-0 text-muted">I do 2d digital art</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Project -->
+<section id="project" class="py-5 d-flex align-items-center" style="min-height:100vh; background:#fff0f5;">
+  <div class="container text-center">
+    <h2 class="mb-5 display-5 fw-bold">My <span style="color:#f95f8f;">Projects</span></h2>
+    <div class="row g-4">
+      
+      <!-- Project 1 -->
+      <div class="col-md-4">
+        <div class="card project-card shadow-lg border-0 h-100">
+          <div class="card-img-wrapper">
+            <img src="gambar/ui.png" class="card-img-top" alt="Project 1">
+          </div>
+          <div class="card-body">
+            <h4 class="fw-bold">Project 1</h4>
+            <p class="text-muted mb-0">UI/UX</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-4">
+        <div class="card project-card shadow-lg border-0 h-100">
+          <div class="card-img-wrapper">
+            <img src="gambar/Screenshot 2025-09-23 231426.png" class="card-img-top" alt="Project 2">
+          </div>
+          <div class="card-body">
+            <h4 class="fw-bold">Project 2</h4>
+            <p class="text-muted mb-0">Coding Using Laravel</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-4">
+        <div class="card project-card shadow-lg border-0 h-100">
+          <div class="card-img-wrapper">
+            <img src="gambar/til.png" class="card-img-top" alt="Project 3">
+          </div>
+          <div class="card-body">
+            <h4 class="fw-bold">Project 3</h4>
+            <p class="text-muted mb-0">Digital Art</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  /* biar gambar tidak pecah dan lebih estetik */
+  .project-card .card-img-wrapper {
+    height: 250px;
+    overflow: hidden;
+    border-top-left-radius: .5rem;
+    border-top-right-radius: .5rem;
+  }
+
+  .project-card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* gambar auto crop biar rapi */
+    transition: transform 0.5s ease;
+  }
+
+  /* hover effect */
+  .project-card:hover img {
+    transform: scale(1.05);
+  }
+
+  .project-card:hover {
+    transform: translateY(-8px);
+    transition: transform 0.3s ease;
+  }
+
+  .project-card .card-body {
+    padding: 1.5rem;
+  }
+</style>
+
+<!-- Certificate -->
+<section id="certificate" class="py-5 d-flex align-items-center" style="min-height:100vh; background:#ffeaf2;">
+  <div class="container text-center">
+    <h2 class="mb-5 display-5 fw-bold">My <span style="color:#f95f8f;">Certificates</span></h2>
+    <div class="row g-4">
+      
+      <!-- Certificate 1 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/1_page-0001.jpg" class="card-img-top" alt="Certificate 1">
+          <div class="card-body">
+            <h5 class="fw-bold">English Booster For Students</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 2 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/3_page-0001.jpg" class="card-img-top" alt="Certificate 2">
+          <div class="card-body">
+            <h5 class="fw-bold">Coding: Kickstarter Roblox</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 3 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/4_page-0001.jpg" class="card-img-top" alt="Certificate 3">
+          <div class="card-body">
+            <h5 class="fw-bold">Informatika Booster For Students</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 4 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/5_page-0001.jpg" class="card-img-top" alt="Certificate 4">
+          <div class="card-body">
+            <h5 class="fw-bold">Coding KickStarter Scratch</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 5 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/6_page-0001.jpg" class="card-img-top" alt="Certificate 5">
+          <div class="card-body">
+            <h5 class="fw-bold">Mobile Application Development</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 6 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/7_page-0001.jpg" class="card-img-top" alt="Certificate 6">
+          <div class="card-body">
+            <h5 class="fw-bold">3D Game Animation</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 7 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/8_page-0001.jpg" class="card-img-top" alt="Certificate 7">
+          <div class="card-body">
+            <h5 class="fw-bold">UI/UX Design and Development</h5>
+            <p class="text-muted mb-0">LearningX Program</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate 8 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="card shadow-lg border-0 h-100 hover-card">
+          <img src="gambar/9_page-0001.jpg" class="card-img-top" alt="Certificate 8">
+          <div class="card-body">
+            <h5 class="fw-bold">Pembekalan Set up Your mind to be a young entrepeuner</h5>
+           
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Contact -->
+<section id="contact" class="d-flex align-items-center" style="min-height:100vh; background:#fff0f5;">
+  <div class="container">
+    <h2 class="text-center mb-4 display-5 fw-bold" data-aos="fade-up">Contact <span style="color:#f95f8f;">Me</span></h2>
+    <p class="text-center fs-5 mb-5" data-aos="fade-up" data-aos-delay="200">Yuk terhubung dengan saya melalui:</p>
+    <div class="row align-items-center">
+      <div class="col-md-6 text-center mb-4 mb-md-0" data-aos="fade-right"><img src="gambar/mamia.png" alt="Contact Illustration" class="img-fluid" style="max-width:350px;"></div>
+      <div class="col-md-6" data-aos="fade-left">
+        <div class="card shadow-lg border-0 p-4" style="border-radius:20px; background:white;">
+          <div class="d-flex align-items-center mb-4"><i class="fa-solid fa-envelope fa-2x me-3" style="color:#f95f8f;"></i><div><p class="fw-bold mb-1">Email</p><p class="text-muted mb-0">Safana.a.w@gmail.com</p></div></div>
+          <div class="d-flex align-items-center mb-4"><i class="fa-brands fa-instagram fa-2x me-3" style="color:#f95f8f;"></i><div><p class="fw-bold mb-1">Instagram</p><a href="https://www.instagram.com/safxnax/" target="_blank" class="text-decoration-none" style="color:#f95f8f;">@safxnax</a></div></div>
+          <div class="d-flex align-items-center"><i class="fa-solid fa-phone fa-2x me-3" style="color:#f95f8f;"></i><div><p class="fw-bold mb-1">Phone</p><p class="text-muted mb-0">+62 811-888-1867</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3 text-white" style="background-color:#f95f8f;">
+  <p class="mt-2">© 2025 Safana. All Rights Reserved.</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>AOS.init();</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Progress Animation -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const progressBars = document.querySelectorAll(".progress-bar");
+    const progressTexts = document.querySelectorAll(".progress-text");
+
+    function animateProgress() {
+      progressBars.forEach((bar, i) => {
+        const value = bar.getAttribute("data-progress");
+        bar.style.width = value + "%";
+        // animate number
+        let count = 0;
+        const target = parseInt(value);
+        const interval = setInterval(() => {
+          if (count >= target) { clearInterval(interval); }
+          else {
+            count++;
+            progressTexts[i].textContent = count;
+          }
+        }, 30);
+      });
+    }
+
+    const skillsSection = document.querySelector("#skills-tools");
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting) {
+        animateProgress();
+        observer.disconnect();
+      }
+    }, { threshold: 0.3 });
+
+    observer.observe(skillsSection);
+  });
+</script>
+</body>
+</html>
